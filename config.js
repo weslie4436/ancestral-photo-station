@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://constraint-markers-endless-address.trycloudflare.com";
+window.VAULT_ORIGIN = "https://bluetooth-hughes-nearly-sports.trycloudflare.com";
