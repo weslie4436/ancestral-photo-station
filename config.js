@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://goat-dim-sisters-fingers.trycloudflare.com";
+window.VAULT_ORIGIN = "https://constraint-markers-endless-address.trycloudflare.com";
