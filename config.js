@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://bluetooth-hughes-nearly-sports.trycloudflare.com";
+window.VAULT_ORIGIN = "https://recommendations-sas-casual-frank.trycloudflare.com";
