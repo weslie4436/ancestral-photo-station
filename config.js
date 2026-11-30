@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://throwing-roommates-achievements-extends.trycloudflare.com";
+window.VAULT_ORIGIN = "https://evaluations-frames-expect-basic.trycloudflare.com";
