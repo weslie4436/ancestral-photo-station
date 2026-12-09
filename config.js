@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://evaluations-frames-expect-basic.trycloudflare.com";
+window.VAULT_ORIGIN = "https://decent-rest-bolt-guru.trycloudflare.com";
