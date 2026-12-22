@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://leadership-laid-tags-helped.trycloudflare.com";
+window.VAULT_ORIGIN = "https://parental-sustained-tutorials-wellness.trycloudflare.com";
